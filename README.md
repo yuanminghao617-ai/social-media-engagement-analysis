@@ -41,7 +41,7 @@ Beyond descriptive analysis, a pure-NumPy AI pipeline is implemented to support 
 | Negative-sentiment posts receive slightly higher interaction | Negative 32.2% vs Neutral 28.6% vs Positive 27.3% |
 | AI modelling supports content-strategy ranking | K-Means separates distinct content clusters; logistic regression identifies high-engagement drivers and ranks platform–content–creator–time combinations |
 
-## Project File Structure
+
 ## Project File Structure
 - `README.md`
 - `Social_Media_Analysis.ipynb`
