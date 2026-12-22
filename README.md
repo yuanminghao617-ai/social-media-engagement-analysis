@@ -64,6 +64,7 @@ Beyond descriptive analysis, a pure-NumPy AI pipeline is implemented to support 
 ### Dependencies
 ```bash
 pip install pandas numpy matplotlib
+```
 
 ## Skills Demonstrated
 Python · Pandas · NumPy · Exploratory Data Analysis · Data cleaning & outlier treatment · Feature engineering · Digital media segmentation · Correlation analysis · K-Means clustering · L2 logistic regression (gradient descent) · Model evaluation (Accuracy/Precision/Recall/F1, R²/RMSE) · Feature-importance interpretation · AI-assisted content strategy prototyping · Matplotlib visualisation
