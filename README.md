@@ -31,11 +31,12 @@ This exploratory data analysis project investigates social media reach and audie
 | Negative-sentiment posts trigger slightly higher audience interaction | Negative 32.2% vs Neutral 28.6% vs Positive 27.3% |
 
 ## Project File Structure
-├── README.md
-├── Social_Media_Analysis.ipynb
-├── social_media_engagement_dataset.csv
-├── social_media_engagement_cleaned.csv
-└── figures/
+- `README.md`
+- `Social_Media_Analysis.ipynb`
+- `social_media_engagement_dataset.csv`
+- `social_media_engagement_cleaned.csv`
+- `figures/`
+
 
 
 ## Environment & Reproduction
