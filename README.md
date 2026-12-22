@@ -42,20 +42,22 @@ Beyond descriptive analysis, a pure-NumPy AI pipeline is implemented to support 
 | AI modelling supports content-strategy ranking | K-Means separates distinct content clusters; logistic regression identifies high-engagement drivers and ranks platform–content–creator–time combinations |
 
 ## Project File Structure
-├─ README.md
-├─ Social_Media_Analysis.ipynb
-├─ social_media_engagement_dataset.csv
-├─ social_media_engagement_cleaned.csv
-└─ figures/
-├─ fig1_platform_performance.png
-├─ fig2_content_type.png
-├─ fig3_tier_mix.png
-├─ fig4_correlation.png
-├─ fig5_posting_window.png
-├─ fig6_influencer_tier.png
-├─ fig7_sentiment.png
-├─ fig8_feature_importance.png
-└─ fig9_content_recommendation.png
+## Project File Structure
+- `README.md`
+- `Social_Media_Analysis.ipynb`
+- `social_media_engagement_dataset.csv`
+- `social_media_engagement_cleaned.csv`
+- `figures/`
+  - `fig1_platform_performance.png`
+  - `fig2_content_type.png`
+  - `fig3_tier_mix.png`
+  - `fig4_correlation.png`
+  - `fig5_posting_window.png`
+  - `fig6_influencer_tier.png`
+  - `fig7_sentiment.png`
+  - `fig8_feature_importance.png`
+  - `fig9_content_recommendation.png`
+
 
 
 ## Environment & Reproduction
