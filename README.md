@@ -65,19 +65,11 @@ Beyond descriptive analysis, a pure-NumPy AI pipeline is implemented to support 
 ```bash
 pip install pandas numpy matplotlib
 
-Skills Demonstrated
+## Skills Demonstrated
 Python · Pandas · NumPy · Exploratory Data Analysis · Data cleaning & outlier treatment · Feature engineering · Digital media segmentation · Correlation analysis · K-Means clustering · L2 logistic regression (gradient descent) · Model evaluation (Accuracy/Precision/Recall/F1, R²/RMSE) · Feature-importance interpretation · AI-assisted content strategy prototyping · Matplotlib visualisation
 
-Limitation & Future Improvement
-The dataset is Kaggle-sourced synthetic/simulated data rather than real platform logs, so findings are for analytical practice and cannot be directly generalised to real social-media ecosystems.
 
-The analysis captures correlational patterns, not causal effects, and has no A/B testing validation.
-
-The AI models are lightweight linear/logistic baselines implemented in NumPy; they capture main effects but not non-linear interactions or temporal dynamics.
-
-Future work could add multimodal text/video features, transformer-based sentiment analysis, non-linear models, recommendation-system evaluation and fairness/ethics auditing for AI-assisted media planning.
-
-Limitation & Future Improvement
+## Limitation & Future Improvement
 -The dataset is Kaggle-sourced synthetic/simulated data rather than real platform logs, so findings are for analytical practice and cannot be directly generalised to real social-media ecosystems.
 -The analysis captures correlational patterns, not causal effects, and has no A/B testing validation.
 -The AI models are lightweight linear/logistic baselines implemented in NumPy; they capture main effects but not non-linear interactions or temporal dynamics.
