@@ -1,7 +1,7 @@
 # Social Media Content Performance & Audience Engagement Analysis
-> Portfolio Project for **HKBU MSc in Artificial Intelligence and Digital Media (AIDM)**
-> Author: YuanMingHao — BCDA undergraduate, HKBU
-> Last Updated: 2026-12-24
+> Portfolio Project for **HKBU MSc in Artificial Intelligence and Digital Media (AIDM)**<br>
+> **Author:** YuanMingHao — BCDA undergraduate, HKBU<br>
+> **Last Updated:** 2026-12-24
 
 ## Project Overview
 This project combines exploratory data analysis with lightweight AI modelling to study social media reach and audience engagement across six mainstream platforms. Using 5,000 social media posts, it examines how platform choice, content format, creator tier, posting time, sentiment tone and hashtag usage relate to interaction metrics such as likes, comments, shares and saves.
